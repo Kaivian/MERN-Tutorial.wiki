@@ -1,1 +1,1 @@
-[Lời mở đầu]()
+[Lời mở đầu](https://github.com/Kaivian/MERN-Tutorial/wiki)
