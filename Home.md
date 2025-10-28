@@ -72,8 +72,3 @@ MERN Stack không chỉ là “stack trendy” mà là **nền tảng vững ch�
 - Tương lai sẽ là **MERN kết hợp TypeScript + Microservices + AI Integration**.
 
 > **Nếu muốn học một stack vừa mạnh, vừa có tương lai rõ ràng, MERN vẫn là lựa chọn số 1 cho thế hệ developer hiện nay.**
-
----
-
-*Viết bởi: [Thế Lực - Kaivian](https://github.com/Kaivian) và ChatGPT  
-Vai trò: Software Engineer / Web Developer (MERN, Spring, Minecraft Plugin)*
